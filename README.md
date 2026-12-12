@@ -52,7 +52,11 @@ Features: `auth`, `books` (Gutendex), `meetings` (MockAPI), `settings`.
 
 ## Team
 
-Solo: Anel Bakhtygereyeva owns every area. See [TEAM.md](TEAM.md).
+| Member | Owns | Demos |
+|---|---|---|
+| Anel Bakhtygereyeva | `core/`, `auth`, `books`, `meetings`, `settings`, release | all features |
+
+Solo project. Backends and the shortlog are in [TEAM.md](TEAM.md).
 
 ## Decisions
 
