@@ -1,0 +1,4 @@
+{
+  "ENV": "dev",
+  "MEETINGS_BASE_URL": "https://6b1da89c7933f61bef1bb8ed.mockapi.io/api/v1"
+}
