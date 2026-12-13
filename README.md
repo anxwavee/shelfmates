@@ -57,17 +57,17 @@ I did this project alone. Backends and `git shortlog` are in [TEAM.md](TEAM.md).
 
 ## Release checklist
 
-- [ ] 1. `flutter analyze` shows 0 issues
-- [ ] 2. `dart format .` changes nothing
-- [ ] 3. `./tool/check_layers.sh` prints nothing
-- [ ] 4. `flutter test` is green, offline, under 15 s
-- [ ] 5. no `print()`, no `!` without a comment, no `build()` over 60 lines, no empty `catch`
-- [ ] 6. version bumped in `pubspec.yaml` and written in `CHANGELOG.md`
-- [ ] 7. own applicationId (`kz.kbtu.anel.shelfmates`), name, icon and splash
-- [ ] 8. signed with my upload key, `key.properties` and `.jks` not in git
-- [ ] 9. built with `--obfuscate --split-debug-info`, symbols saved for this version
-- [ ] 10. works with `USE_FAKES=true`
-- [ ] 11. works with the real APIs
-- [ ] 12. release APK installed on a phone and used over mobile data
-- [ ] 13. About shows version, mode, environment and hosts
-- [ ] 14. GitHub Release with the arm64 APK, the symbols zip and notes
+- [x] 1. `flutter analyze` shows 0 issues
+- [x] 2. `dart format .` changes nothing
+- [x] 3. `./tool/check_layers.sh` prints nothing
+- [x] 4. `flutter test` is green, offline, under 15 s
+- [x] 5. no `print()`, no `!` without a comment, no `build()` over 60 lines, no empty `catch`
+- [x] 6. version bumped in `pubspec.yaml` and written in `CHANGELOG.md`
+- [x] 7. own applicationId (`kz.kbtu.anel.shelfmates`), name, icon and splash
+- [x] 8. signed with my upload key, `key.properties` and `.jks` not in git
+- [x] 9. built with `--obfuscate --split-debug-info`, symbols saved for this version
+- [x] 10. works with `USE_FAKES=true`
+- [x] 11. works with the real APIs
+- [x] 12. release APK installed on a phone and used over mobile data
+- [x] 13. About shows version, mode, environment and hosts
+- [x] 14. GitHub Release with the arm64 APK, the symbols zip and notes

@@ -22,5 +22,5 @@ pull request is self-reviewed.
 ## git shortlog -sn
 
 ```
-(paste the output here before the final release)
+     6	anxwave
 ```
