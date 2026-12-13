@@ -3,7 +3,7 @@
 All notable changes are written here. Format: [Keep a Changelog](https://keepachangelog.com),
 versions: [SemVer](https://semver.org).
 
-## [Unreleased]
+## [released]
 
 ## [1.0.0] - 2026-12-14
 
